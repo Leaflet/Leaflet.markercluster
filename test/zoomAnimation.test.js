@@ -147,7 +147,7 @@ describe('zoomAnimation', () => {
 		vi.advanceTimersByTime(1000);
 		map.setView([-37.77852090603777, 175.3103667497635], 15);
 
-		//Run the the animation
+		//Run the animation
 		vi.advanceTimersByTime(1000);
 
 		expect(marker._icon).not.toBe(undefined);
@@ -170,7 +170,7 @@ describe('zoomAnimation', () => {
 
 		map.fitBounds(new L.LatLngBounds(new L.LatLng(15.830972671508789, -61.807167053222656), new L.LatLng(16.516849517822266, -61.0)));
 
-		//Run the the animation
+		//Run the animation
 		vi.advanceTimersByTime(1000);
 
 		//Now the second one should be visible on the map
@@ -199,7 +199,7 @@ describe('zoomAnimation', () => {
 		//Zoom so that all the markers will be visible (Same as zoomToShowLayer)
 		map.setView(marker1.getLatLng(), 18);
 
-		//Run the the animation
+		//Run the animation
 		vi.advanceTimersByTime(1000);
 
 		//Now the markers should all be visible, and there should be no visible clusters
@@ -253,7 +253,7 @@ describe('zoomAnimation', () => {
 
 			parentCluster.fire('click', null, true);
 
-			//Run the the animation
+			//Run the animation
 			vi.advanceTimersByTime(1000);
 
 			expect(map.getZoom()).toBe(initialZoom + 1); // The fitBounds with 200px height should result in zooming 1 level in.
@@ -303,7 +303,7 @@ describe('zoomAnimation', () => {
 
 			group.zoomToShowLayer(marker, zoomCallbackSpy);
 
-			//Run the the animation
+			//Run the animation
 			vi.advanceTimersByTime(1000);
 
 			//Marker should be visible, map center and zoom level should stay the same, callback called once
@@ -334,7 +334,7 @@ describe('zoomAnimation', () => {
 
 			group.zoomToShowLayer(marker, zoomCallbackSpy);
 
-			//Run the the animation
+			//Run the animation
 			vi.advanceTimersByTime(1000);
 
 			//Marker should be visible, map center should be equal to marker center,
@@ -367,7 +367,7 @@ describe('zoomAnimation', () => {
 
 			group.zoomToShowLayer(marker1, zoomCallbackSpy);
 
-			//Run the the animation
+			//Run the animation
 			vi.advanceTimersByTime(1000);
 
 			//Now the markers should all be visible, there should be no visible clusters, and callback called once
@@ -400,7 +400,7 @@ describe('zoomAnimation', () => {
 
 			group.zoomToShowLayer(marker1, zoomCallbackSpy);
 
-			//Run the the animation
+			//Run the animation
 			vi.advanceTimersByTime(1000);
 
 			//Now the markers should all be visible, there should be no visible clusters, and callback called once
@@ -433,7 +433,7 @@ describe('zoomAnimation', () => {
 
 			group.zoomToShowLayer(marker1, zoomCallbackSpy);
 
-			//Run the the animation
+			//Run the animation
 			vi.advanceTimersByTime(1000);
 
 			//Now the markers should all be visible, parent cluster should be spiderfied, and callback called once
@@ -465,7 +465,7 @@ describe('zoomAnimation', () => {
 
 			group.zoomToShowLayer(marker1, zoomCallbackSpy);
 
-			//Run the the animation
+			//Run the animation
 			vi.advanceTimersByTime(1000);
 
 			//Now the markers should all be visible (zoomed or spiderfied), and callback called once
@@ -503,7 +503,7 @@ describe('zoomAnimation', () => {
 
 			group.zoomToShowLayer(marker1, zoomCallbackSpy);
 
-			//Run the the animation
+			//Run the animation
 			vi.advanceTimersByTime(1000);
 
 			//Now the markers should all be visible (zoomed or spiderfied), and callback called once
